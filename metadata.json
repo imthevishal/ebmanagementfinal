@@ -1,0 +1,5 @@
+{
+  "name": "VoltFlow - EB Management System",
+  "description": "A comprehensive Electricity Billing and Management System featuring user dashboards, bill payment, complaint tracking, and admin controls for infrastructure maintenance and user billing.",
+  "requestFramePermissions": []
+}
